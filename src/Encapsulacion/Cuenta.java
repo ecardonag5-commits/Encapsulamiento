@@ -24,4 +24,5 @@ public class Cuenta {
     public void mostrarSaldo() {
         System.out.println("Titular: " + titular + " | Saldo: " + saldo);
     }
+    
 }

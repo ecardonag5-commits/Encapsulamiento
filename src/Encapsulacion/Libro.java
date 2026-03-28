@@ -19,3 +19,4 @@ public class Libro {
         System.out.println(titulo + " - " + autor + " (" + paginas + " páginas)");
     }
 }
+

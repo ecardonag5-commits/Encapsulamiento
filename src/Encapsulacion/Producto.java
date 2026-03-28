@@ -19,3 +19,4 @@ public class Producto {
         System.out.println("Código: " + codigo + " | Nombre: " + nombre + " | Precio: " + precio);
     }
 }
+
